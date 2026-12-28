@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 440" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="18" y1="18" x2="690" y2="418" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2B4D61"/>
+      <stop offset="1" stop-color="#171F29"/>
+    </linearGradient>
+    <linearGradient id="paper" x1="180" y1="82" x2="544" y2="367" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F2F1EB"/>
+      <stop offset="1" stop-color="#DDE7E8"/>
+    </linearGradient>
+    <pattern id="dots" width="30" height="30" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#E0F2FF" fill-opacity=".13"/>
+    </pattern>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h720v440H0z"/>
+  <path fill="url(#dots)" d="M0 0h720v440H0z"/>
+  <circle cx="602" cy="105" r="82" fill="#8EC7E5" fill-opacity=".1"/>
+  <rect x="145" y="59" width="430" height="322" rx="12" fill="#121921" fill-opacity=".55" stroke="#DBECF5" stroke-opacity=".22"/>
+  <path d="M145 105h430" stroke="#DBECF5" stroke-opacity=".15"/>
+  <circle cx="170" cy="82" r="4" fill="#ED8C92"/>
+  <circle cx="186" cy="82" r="4" fill="#E5C47A"/>
+  <circle cx="202" cy="82" r="4" fill="#8CC99B"/>
+  <circle cx="360" cy="147" r="23" fill="#E7E5DB"/>
+  <path d="M346 153c7-21 17-28 29-19-4 18-14 27-29 19Zm10-17c0 12 4 19 13 23m-24-11 20-16" stroke="#566575" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+  <rect x="229" y="188" width="262" height="40" rx="20" fill="url(#paper)"/>
+  <circle cx="251" cy="208" r="7" stroke="#64788A" stroke-width="2"/>
+  <path d="m256 213 5 5" stroke="#64788A" stroke-linecap="round" stroke-width="2"/>
+  <rect x="271" y="205" width="161" height="6" rx="3" fill="#75828C" fill-opacity=".28"/>
+  <rect x="187" y="247" width="346" height="43" rx="5" fill="url(#paper)"/>
+  <rect x="203" y="259" width="169" height="6" rx="3" fill="#475F70" fill-opacity=".7"/>
+  <rect x="203" y="273" width="294" height="4" rx="2" fill="#75828C" fill-opacity=".45"/>
+  <rect x="187" y="300" width="346" height="43" rx="5" fill="url(#paper)"/>
+  <rect x="203" y="312" width="141" height="6" rx="3" fill="#475F70" fill-opacity=".7"/>
+  <rect x="203" y="326" width="264" height="4" rx="2" fill="#75828C" fill-opacity=".45"/>
+</svg>
